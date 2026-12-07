@@ -1,6 +1,4 @@
-# Ex.No.4 – EXP 4
-
-## Generate the Prompt and Evaluate the Following Prompt Patterns - Zero-shot Prompting.• Few-shot Prompting - Chain of Thought - Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
+# Ex.No.4 – Generate the Prompt and Evaluate the Following Prompt Patterns - Zero-shot Prompting.• Few-shot Prompting - Chain of Thought - Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
 
 ### Aim:
 
